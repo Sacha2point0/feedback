@@ -526,7 +526,10 @@
       try {
         state = await api("/api/state");
         if (!urlCode || urlCode === state.session.code) return viewMap();
-      } catch {}
+      } catch (ex) {
+        // Coupure réseau : on garde la progression et on réessaie, au lieu de déconnecter le joueur.
+        if (ex.status !== 401) { toast("Connexion perdue, nouvel essai…"); return setTimeout(boot, 3000); }
+      }
       // Nouveau code de session dans le lien, ou session fermée : on repart de l'écran titre.
       token = null;
       save("fq-token", null);
