@@ -20,10 +20,17 @@ if (!ADMIN_CODE) {
   console.log(`[formateur] ADMIN_CODE non défini. Code temporaire pour ce démarrage : ${ADMIN_CODE}`);
 }
 
-const store = await createStore();
+// Pas de « top-level await » : l'hébergeur charge ce fichier avec require().
+let store = null;
+const ready = createStore().then((s) => { store = s; console.log(`[stockage] ${s.kind}`); });
+ready.catch((err) => console.error("[stockage] initialisation impossible :", err.message));
+
 const app = express();
 app.set("trust proxy", 1);
 app.use(express.json({ limit: "20kb" }));
+app.use("/api", (req, res, next) => {
+  ready.then(() => next(), () => res.status(503).json({ error: "Le serveur démarre ou la base est indisponible. Réessaie dans un instant." }));
+});
 
 const wrap = (fn) => (req, res, next) => fn(req, res, next).catch(next);
 const fail = (res, status, message) => res.status(status).json({ error: message });
@@ -222,4 +229,4 @@ app.use((err, req, res, next) => {
 });
 
 const port = Number(process.env.PORT || 3000);
-app.listen(port, () => console.log(`Feedback Quest sur le port ${port} — stockage ${store.kind}, notation ${graderMode}`));
+app.listen(port, () => console.log(`Feedback Quest sur le port ${port} — notation ${graderMode}`));
