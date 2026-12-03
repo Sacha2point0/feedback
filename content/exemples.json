@@ -1,0 +1,282 @@
+{
+"1": [
+["M", "Karim, tu as deux minutes ? Je voudrais revenir sur mardi soir."],
+["O", "Quand le ton est monté dans la cage d'escalier, tu es intervenu calmement. Tu as proposé aux deux locataires de se retrouver le lendemain dans la loge, tu les as écoutés chacun leur tour, puis tu m'as envoyé un compte rendu écrit."],
+["C", "Ils se sont mis d'accord sur des horaires et aucune réclamation n'est arrivée à l'agence. Grâce à ton compte rendu, je savais quoi répondre si l'un d'eux appelait."],
+["A", "Garde ces deux réflexes : proposer un échange à froid, et me laisser une trace écrite."],
+["R", "C'est ce qui évite que les conflits de voisinage remontent à l'agence. Si tu es d'accord, j'aimerais que tu racontes ta façon de faire à la prochaine réunion de secteur."]
+],
+"2": [
+["M", "Sandrine, je peux te prendre deux minutes à propos du hall des Rives ?"],
+["O", "Tu as contacté l'animateur du centre social de ta propre initiative, et vous avez organisé deux après-midi de peinture avec six jeunes du quartier."],
+["C", "Depuis un mois, le hall n'a pas été tagué une seule fois, et plusieurs locataires ont remercié l'agence. Tu as aussi créé un lien avec des jeunes que nous ne touchions pas."],
+["A", "J'aimerais que tu gardes ce contact avec le centre social et que tu me dises si tu vois une autre résidence où tenter la même chose."],
+["R", "Si ça marche ailleurs, nous aurons moins de dégradations et des halls dont les habitants prennent soin. Je te soutiendrai pour le matériel."]
+],
+"3": [
+["M", "Nadia, tu as un instant ? Je veux revenir sur ce qui s'est passé avec Madame du deuxième."],
+["O", "Tu as remarqué que sa boîte aux lettres débordait depuis trois jours alors qu'elle descend chaque matin. Tu as sonné, et sans réponse, tu m'as prévenu et tu as appelé les secours."],
+["C", "Elle avait fait une chute et elle a été prise en charge à temps. Sans ton attention à ce détail et ton alerte immédiate, personne ne l'aurait trouvée avant plusieurs jours."],
+["A", "Continue à te fier à ces signaux et à alerter tout de suite, même quand tu as un doute."],
+["R", "C'est ce qui protège nos locataires les plus isolés. Je vais citer ton réflexe en exemple à toute l'équipe, sans donner le nom de la locataire."]
+],
+"4": [
+["M", "Julien, tu as cinq minutes ? J'ai un retour à te faire sur ton diagnostic des menuiseries."],
+["O", "Tu as visité tous les logements accessibles, photographié chaque fenêtre et classé les défauts dans un tableau par bâtiment."],
+["C", "La maîtrise d'ouvrage a repris ton tableau tel quel dans le cahier des charges. Le programme a gagné trois semaines, et les 48 logements seront traités plus tôt."],
+["A", "Je te propose d'utiliser ce même format, photo et tableau par bâtiment, pour les prochains diagnostics avant travaux."],
+["R", "Ton travail sert bien au-delà de l'agence : il fait gagner du temps à toute la chaîne. Je l'ai dit à la maîtrise d'ouvrage, et je le dirai en réunion d'agence."]
+],
+"5": [
+["M", "Claire, je peux te parler deux minutes du chantier de réhabilitation ?"],
+["O", "Pendant trois mois, tu as affiché chaque lundi le planning de la semaine dans les halls et tenu une permanence d'une heure. Tu as prévenu un par un les locataires fragiles avant chaque coupure d'eau."],
+["C", "Aucune réclamation n'est remontée au siège sur toute la durée des travaux. Sur un chantier en site occupé, avec du bruit et des coupures, c'est rare."],
+["A", "J'aimerais que tu mettes ta méthode par écrit en une page, pour la présenter aux autres responsables de secteur."],
+["R", "Elle peut devenir notre façon de faire sur les prochains chantiers. Tu en seras la référente si tu le souhaites."]
+],
+"6": [
+["M", "Émilie, tu as un moment ? Je voudrais te parler de l'enquête SLS."],
+["O", "Après la première relance, tu as appelé toi-même les 150 locataires qui n'avaient pas répondu."],
+["C", "Le taux de retour est passé de 78 % l'an dernier à 94 % cette année. Cela veut dire moins de pénalités à appliquer, donc moins de réclamations pour toute l'équipe."],
+["A", "Je te propose de présenter ta méthode d'appel à l'équipe lundi : ce que tu dis au téléphone et à quel moment tu appelles."],
+["R", "Si chacun la reprend l'an prochain, nous pouvons garder ce niveau de retour sans que tout repose sur toi."]
+],
+"7": [
+["M", "Mehdi, je peux te voir deux minutes au sujet de la procédure de mutation ?"],
+["O", "De ta propre initiative, tu as réécrit la procédure sur deux pages, avec un logigramme et une liste unique de pièces à fournir."],
+["C", "La direction l'a validée et toutes les agences l'utilisent maintenant. Les locataires comprennent ce qu'on leur demande, et les agences nous appellent moins pour des précisions."],
+["A", "Continue à me signaler les procédures que tu trouves trop lourdes, avec une proposition comme celle-ci."],
+["R", "Ce que tu as fait dépasse notre pôle : c'est toute l'organisation qui en profite. Je l'ai noté pour ton entretien annuel."]
+],
+"8": [
+["M", "Thomas, tu as cinq minutes ? Je veux revenir sur un point de ton entretien annuel."],
+["O", "Il y a six mois, nous avions parlé du retard de tes comptes rendus. Depuis trois mois, tous sont envoyés au plus tard deux jours après la réunion, avec les décisions et les responsables clairement indiqués."],
+["C", "Les équipes savent qui fait quoi dès la sortie de réunion, et je n'ai plus à relancer pour connaître les décisions."],
+["A", "Garde ce rythme de deux jours et ce format décisions et responsables."],
+["R", "C'est un vrai progrès et je tenais à te le dire : le sujet est clos pour moi. Tes comptes rendus servent maintenant de modèle au service."]
+],
+"9": [
+["M", "Patrick, tu as deux minutes ? Je veux te parler de ton astreinte de dimanche."],
+["O", "Tu as fait intervenir le prestataire en moins de deux heures, tu as fait passer un mot dans chaque boîte aux lettres et tu as vérifié le soir que le chauffage était revenu. Lundi à 8 h, j'avais ton compte rendu : cause, actions, coût estimé."],
+["C", "80 logements ont retrouvé le chauffage dans la journée, en plein mois de janvier, et les locataires ont été informés sans avoir à appeler. De mon côté, j'ai pu répondre à la direction dès lundi matin."],
+["A", "Continue à traiter les urgences avec ces trois temps : intervention, information des locataires, compte rendu."],
+["R", "C'est exactement ce qu'on attend d'une astreinte. Je vais reprendre ton compte rendu comme modèle pour les autres techniciens."]
+],
+"10": [
+["M", "Sophie, tu as une minute ? Je voulais te dire quelque chose à propos des dépôts de garantie."],
+["O", "La semaine dernière, à ma demande, tu as réorganisé le travail de ton pôle : la vingtaine de dossiers bloqués a été traitée en trois jours, et tu m'as prévenu dès que les virements sont partis."],
+["S", "Je suis soulagé, et vraiment reconnaissant."],
+["B", "Mon équipe recevait des appels de locataires tous les jours. Nous avions besoin de leur donner une date fiable, et ton message nous l'a permis."],
+["D", "Merci à toi et à ton pôle. Serais-tu d'accord pour qu'on garde ce réflexe : se prévenir directement dès qu'un blocage touche nos deux pôles ?"]
+],
+"11": [
+["M", "Bruno, tu as cinq minutes ? Je voudrais qu'on parle des clés des logements vacants."],
+["O", "Depuis un mois, les clés ne sont pas déposées à l'agence après les états des lieux de sortie : elles restent chez toi."],
+["C", "À deux reprises, l'entreprise de remise en état s'est déplacée pour rien et nous a facturé le déplacement. Un logement a été reloué avec une semaine de retard."],
+["A", "J'ai besoin que les clés soient à l'agence le jour même de l'état des lieux. Qu'est-ce qui te pousse à les garder ? Si c'est une question d'organisation, cherchons une solution ensemble."],
+["R", "Comme ça, les entreprises accèdent aux logements sans passer par toi et nous relouons dans les délais. On fait le point dans quinze jours ?"]
+],
+"12": [
+["M", "Lucie, je peux te parler deux minutes ? C'est au sujet du téléphone professionnel."],
+["O", "Cette semaine, quatre locataires ont appelé l'agence en disant qu'ils n'arrivaient pas à te joindre l'après-midi. J'ai moi-même essayé deux fois à 15 h, sans réponse ni rappel."],
+["C", "Les locataires se tournent vers l'agence, qui ne peut pas répondre à ta place, et ils ont l'impression que personne ne les écoute."],
+["A", "Que se passe-t-il l'après-midi : le réseau, tes tournées, la charge ? Selon ta réponse, on peut ajuster ton organisation. Ce que j'attends, c'est une réponse ou un rappel dans la demi-journée."],
+["R", "L'objectif, c'est que les locataires te joignent pendant tes horaires et que l'agence ne reçoive plus ces appels. On regarde ensemble vendredi si ça va mieux ?"]
+],
+"13": [
+["M", "Franck, j'ai besoin de te parler cinq minutes de sécurité. C'est le bon moment ?"],
+["O", "Je t'ai vu à deux reprises diluer des produits concentrés à mains nues. Nous en avions déjà parlé il y a un mois."],
+["C", "Ces produits brûlent la peau et les yeux, même quand on fait attention. Si tu te blesses, c'est ta santé qui est touchée, et ma responsabilité est engagée."],
+["A", "Sur ce point, il n'y a pas de marge : gants et lunettes à chaque dilution. S'ils te gênent ou s'ils sont mal rangés, dis-le-moi et on change de modèle ou d'emplacement."],
+["R", "Je veux que tu rentres chez toi le soir sans blessure. Est-ce que tu t'engages à les porter dès aujourd'hui ? Je repasserai te voir la semaine prochaine."]
+],
+"14": [
+["M", "Antoine, tu as cinq minutes ? Je voudrais revenir sur la toiture-terrasse."],
+["O", "Tu as commandé la réfection pour 4 200 € en appelant directement l'entreprise, sans devis validé. Au-delà de 1 500 €, la règle demande au moins un devis."],
+["C", "La comptabilité a bloqué la facture et l'entreprise attend son paiement. Sans devis, nous ne pouvons pas justifier le prix si on nous le demande."],
+["A", "Je comprends que tu aies voulu aller vite face à l'infiltration, et c'était le bon souci. La prochaine fois, appelle-moi : en urgence, je peux valider un devis par mail dans l'heure."],
+["R", "Tu gardes ta réactivité et la commande reste dans les règles. Pour cette facture, on régularise ensemble cette semaine."]
+],
+"15": [
+["M", "Damien, j'ai besoin de te voir maintenant, en tête à tête. C'est important."],
+["O", "Une locataire m'a transmis une capture d'écran du groupe WhatsApp des résidents. Tu y écris que Monsieur X du 4e ne paie jamais son loyer. Une soixantaine de personnes ont vu ce message."],
+["C", "C'est une information confidentielle sur un locataire, rendue publique devant ses voisins. C'est un manquement au devoir de réserve, qui peut lui nuire et qui engage notre organisme."],
+["A", "Je te demande de supprimer ce message aujourd'hui et de ne plus évoquer la situation d'un locataire sur ce groupe. Avant d'aller plus loin, j'aimerais entendre ce qui s'est passé."],
+["R", "Les locataires doivent pouvoir nous faire confiance sur ce que nous savons d'eux. Nous verrons ensemble comment répondre à Monsieur X s'il réagit."]
+],
+"16": [
+["M", "Valérie, tu as cinq minutes ? Je voudrais qu'on parle du suivi des dossiers dans le logiciel."],
+["O", "Pendant tes deux semaines de congés, tes collègues ont dû rappeler des locataires sans savoir ce qui leur avait été dit. Sur tes 40 dossiers actifs, 12 n'ont aucun échange saisi depuis plus d'un mois."],
+["C", "Les locataires ont dû tout réexpliquer, et tes collègues ont perdu du temps et se sont retrouvés en difficulté au téléphone."],
+["A", "J'ai besoin que chaque échange soit saisi le jour même. Qu'est-ce qui t'en empêche aujourd'hui ? On peut voir ensemble comment te faire gagner du temps sur la saisie."],
+["R", "N'importe quel collègue pourra alors reprendre un de tes dossiers sans rappeler le locataire. On regarde les 12 dossiers ensemble jeudi ?"]
+],
+"17": [
+["M", "Olivier, je peux te voir cinq minutes ? C'est à propos de la réunion du lundi."],
+["O", "Sur les six dernières réunions, tu es arrivé cinq fois avec dix à vingt minutes de retard."],
+["C", "L'équipe reprend les points pour toi, la réunion perd en efficacité, et la semaine dernière une collègue a fait une remarque agacée."],
+["A", "J'ai besoin que tu sois là à 9 h. Y a-t-il une contrainte le lundi matin que je ne connais pas ? Si c'est le cas, parlons-en."],
+["R", "La réunion tiendra en 45 minutes et l'ambiance de l'équipe restera bonne. On fait le point dans un mois."]
+],
+"18": [
+["M", "Stéphanie, tu as dix minutes ? Je voudrais qu'on parle de tes échanges avec la maintenance."],
+["O", "Ce mois-ci, tu as envoyé trois mails au service maintenance pour signaler des retards, chaque fois avec le directeur général en copie."],
+["C", "Le responsable maintenance s'en est plaint, et les échanges entre nos deux services se sont tendus. Sur le fond, tes signalements sont justifiés : c'est la manière qui pose problème."],
+["A", "Je te propose une autre voie : tu appelles d'abord le responsable maintenance, et si rien ne bouge sous une semaine, tu m'en parles et je porte le sujet."],
+["R", "Tu obtiendras des réponses plus vite, et nous garderons une coopération dont ton pôle a besoin tous les jours. On en reparle à notre prochain point ?"]
+],
+"19": [
+["M", "Laurent, j'ai besoin de te voir un quart d'heure au sujet du reporting vacance."],
+["O", "Pour la deuxième fois en trois mois, le tableau contenait des erreurs : 14 logements comptés vacants étaient déjà reloués. Je l'ai découvert en séance, face au directeur."],
+["C", "Le comité de direction décide à partir de ces chiffres. J'ai été mis en difficulté, et la fiabilité de notre service est mise en doute."],
+["A", "J'aimerais comprendre d'où vient l'écart. Je te propose aussi un contrôle : croiser le tableau avec les baux signés, et me l'envoyer deux jours avant le comité."],
+["R", "Nous présenterons des chiffres justes et tu ne seras plus exposé en séance. On teste ce contrôle dès le mois prochain."]
+],
+"20": [
+["M", "Est-ce que je peux te parler cinq minutes de notre point mensuel ?"],
+["O", "Sur les quatre derniers mois, le point a été déplacé trois fois, chaque fois la veille au soir. J'ai dû décaler deux rendez-vous avec des locataires, et des décisions que j'attendais ont pris un mois de retard."],
+["S", "Je me sens en difficulté, et frustré."],
+["B", "J'ai besoin de pouvoir compter sur ce créneau pour obtenir tes arbitrages et organiser le travail de mon pôle."],
+["D", "Serais-tu d'accord pour choisir un créneau qui tienne mieux dans ton agenda ? Et quand tu dois le déplacer, pour qu'on prévoie quinze minutes par téléphone dans la semaine ?"]
+],
+"21": [
+["M", "Sébastien, tu as cinq minutes ? J'ai un retour précis à te faire sur ton rapport."],
+["O", "Ton rapport sur le dégât des eaux fait douze pages. Il décrit la chronologie, il est illustré, et je n'y ai relevé aucune erreur."],
+["C", "L'assureur l'a accepté sans demander un seul complément. Sur un sinistre de cette taille, cela nous évite plusieurs semaines d'allers-retours."],
+["A", "Ce qui a fait la différence, c'est la chronologie datée et les photos légendées. Garde ces deux éléments dans tes prochains rapports."],
+["R", "Je compte reprendre ta trame comme modèle pour les rapports de sinistre de l'agence. Tel qu'il est, ce rapport a pleinement rempli son rôle."]
+],
+"22": [
+["M", "Marc, deux minutes, entre nous."],
+["O", "Vendredi soir, tu as trouvé dans la nuit un hébergement pour les quatre familles, tu as organisé le gardiennage du bâtiment, et la direction était informée samedi à 7 h."],
+["C", "Quatre familles ont dormi à l'abri, le bâtiment était sécurisé, et la direction a pu répondre à la mairie dès le matin."],
+["A", "Je voulais te le dire simplement : c'était maîtrisé de bout en bout. Une nuit comme celle-là, ça pèse. De quoi as-tu besoin cette semaine ?"],
+["R", "Je sais que je peux compter sur toi dans une crise, et je veux que tu puisses aussi compter sur moi."]
+],
+"23": [
+["M", "Isabelle, tu as dix minutes ? Je voudrais qu'on parle du tableau de bord des réclamations."],
+["O", "Ce que j'ai vu de ton travail est solide et précis. Le tableau devait être diffusé il y a trois semaines, et la direction a relancé deux fois."],
+["C", "Sans ce tableau, la direction décide sans chiffres. Un tableau juste à 95 % et diffusé aujourd'hui lui sert davantage qu'un tableau parfait dans un mois."],
+["A", "Je te propose de définir ensemble ce qui suffit : les cinq indicateurs demandés, vérifiés une fois. On fixe la diffusion à vendredi, et je le relis avec toi jeudi."],
+["R", "S'il reste une erreur, nous la corrigerons dans la version suivante, et c'est moi qui en répondrai devant la direction."]
+],
+"24": [
+["M", "Grégory, j'ai cinq minutes à te prendre. Je te dis ce que je vois, tu me réponds ensuite."],
+["O", "Dans l'outil, tu as 40 interventions qui dépassent le délai, certaines depuis deux mois. Je l'ai découvert en consultant l'outil, tu ne m'en avais pas parlé."],
+["C", "Des locataires attendent une réparation depuis deux mois. Et de mon côté, je ne peux pas t'aider ni répartir la charge si je ne suis pas prévenu."],
+["A", "J'ai besoin d'être alerté dès qu'une intervention dépasse le délai : c'est une attente professionnelle, pas un aveu de faiblesse. Cette semaine, on trie les 40 ensemble et je t'affecte un renfort sur les plus anciennes."],
+["R", "L'objectif est de revenir sous dix interventions en retard d'ici un mois, avec un point chaque lundi."]
+],
+"25": [
+["M", "Aurélie, tu as dix minutes ? Je te le dis tout de suite : ce n'est pas notre relation qui est en cause, j'apprécie ton travail avec les locataires."],
+["O", "Trois locataires ont appelé pour savoir quand leur cuisine serait refaite, en disant que tu le leur avais promis. Aucune de ces demandes n'a été validée."],
+["C", "Si la validation est refusée, ces locataires seront plus déçus que si on leur avait dit dès le début que la demande devait être étudiée. Et c'est toi qui devras le leur annoncer."],
+["A", "Je te propose une phrase pour ces situations : « Je note votre demande, elle doit être validée, je vous réponds sous quinze jours. » On rappelle les trois locataires ensemble cette semaine."],
+["R", "Tu resteras à l'écoute des locataires, sans engager l'organisme sur ce qui n'est pas décidé."]
+],
+"26": [
+["M", "Cédric, tu as cinq minutes ? Je veux te parler de ta charge de travail."],
+["O", "Ce mois-ci, tu as aidé la communication, la comptabilité et les ressources humaines. Dans le même temps, 15 courriers de notre service sont partis en retard, dont deux mises en demeure."],
+["C", "Ton esprit d'entraide est apprécié dans tout le siège, et je le vois. Une mise en demeure en retard, c'est une procédure qui peut tomber : le travail de notre service doit passer en premier."],
+["A", "À partir d'aujourd'hui, quand un autre service te sollicite, tu as mon autorisation de répondre : « Voyez avec mon responsable. » C'est moi qui dirai oui ou non."],
+["R", "Tu n'auras plus à refuser toi-même, et nos courriers partiront dans les délais. On vérifie les envois ensemble en fin de mois."]
+],
+"27": [
+["M", "Yannick, deux minutes, je vais droit au but."],
+["O", "Tes pré-visites durent cinq minutes. Le mois dernier, trois états des lieux de sortie ont révélé des dégradations non signalées."],
+["C", "Deux locataires contestent les retenues sur leur dépôt de garantie. Chaque contestation, ce sont des courriers et une nouvelle visite : bien plus de temps que tu n'en as gagné."],
+["A", "Je te donne une grille d'une page, dix points à cocher. Compte quinze minutes par pré-visite."],
+["R", "Zéro dégradation oubliée, zéro contestation. On fait le bilan jeudi en huit, à 10 h."]
+],
+"28": [
+["M", "Fatima, tu as trois minutes ? Un seul point."],
+["O", "Tu réponds aux locataires dans l'heure, et c'est une vraie force. Sur tes 20 dernières réponses, 7 ont entraîné une relance : pièce jointe oubliée, question non traitée ou montant erroné."],
+["C", "Chaque relance te prend plus de temps qu'une relecture, et le locataire attend sa vraie réponse plus longtemps."],
+["A", "Je te propose un rituel de trente secondes avant chaque envoi : pièce jointe, toutes les questions traitées, montant vérifié."],
+["R", "Tu gardes ta rapidité et tu divises tes relances. Objectif : moins de deux relances sur les vingt prochaines réponses. On compte ensemble dans quinze jours."]
+],
+"29": [
+["M", "Hélène, tu as dix minutes ? Je voudrais qu'on regarde ensemble tes dossiers."],
+["O", "Je vois le temps que tu passes au téléphone et le nombre de relances que tu fais. Sur tes 25 dossiers, aucun plan d'apurement n'a été signé depuis trois mois, et aucun dossier n'a été transmis à l'huissier."],
+["C", "Pendant ce temps, les dettes des locataires augmentent et deviennent plus difficiles à rembourser pour eux."],
+["A", "Je te propose de choisir ensemble les deux dossiers les plus avancés. Pour chacun, une seule décision cette semaine : un plan signé ou une transmission à l'huissier."],
+["R", "Objectif : deux dossiers aboutis d'ici la fin du mois. On fait le point vendredi, juste sur ces deux-là."]
+],
+"30": [
+["M", "Jean-Pierre, tu as dix minutes ? Je voudrais qu'on parle du planning."],
+["O", "Tu fais ton planning sur papier, puis tu le ressaisis le vendredi soir. Cela te prend environ trois heures par semaine, et tes gardiens reçoivent leur planning plus tard que ceux des autres secteurs."],
+["C", "Ta méthode a fait ses preuves pendant des années, et tes plannings sont fiables. Aujourd'hui, tes gardiens ont moins de temps que les autres pour s'organiser."],
+["A", "Je te propose un essai de trois semaines : tu fais le planning directement dans l'outil, et je m'assois avec toi les deux premiers jeudis."],
+["R", "Le résultat attendu : un planning disponible le jeudi, et trois heures récupérées pour le terrain. Si l'outil te fait défaut pendant l'essai, on en reparle."]
+],
+"31": [
+["M", "Malik, tu as deux minutes ? Je voulais te parler de mes trois semaines d'arrêt."],
+["O", "Tu as repris mon secteur en plus du tien. Tu as fait la tournée des loges chaque mardi et tenu un cahier de passation avec les interventions en cours, les réclamations et les points à suivre."],
+["S", "Je suis touché, et vraiment reconnaissant."],
+["B", "J'avais besoin de savoir mes gardiens et mes locataires suivis. Grâce à ton cahier, j'ai repris en une matinée, et aucune demande n'était restée sans réponse."],
+["D", "Merci. Je te propose qu'on garde ce cahier comme modèle pour nos absences. Et le jour où tu as besoin que je couvre ton secteur, dis-le-moi."]
+],
+"32": [
+["M", "Nathalie, je peux te prendre une minute ? C'est à propos de ta séance sur la trêve hivernale."],
+["O", "Tu as animé une heure pour mes neuf chargés de clientèle, et tu leur as laissé une fiche d'une page avec les cinq questions les plus fréquentes."],
+["S", "Je suis soulagé, et content du résultat."],
+["B", "Mon équipe avait besoin de réponses sûres face à des locataires inquiets. Depuis ta séance, elle répond seule et ne vous transfère presque plus d'appels."],
+["D", "Merci pour ce temps. Serais-tu d'accord pour refaire ce format à chaque changement de règle important ? De mon côté, je te remonterai les questions qui reviennent."]
+],
+"33": [
+["M", "Thierry, tu as cinq minutes ? Je voudrais te parler du local de stockage."],
+["O", "Deux fois ce mois-ci, mes agents ont trouvé le local sans détergent ni sacs-poubelle, et le cahier ne mentionne aucune sortie. Un de tes agents m'a dit qu'il se servait sur ta consigne."],
+["S", "Je suis embêté, et agacé pour mes agents."],
+["B", "J'ai besoin que mon équipe trouve le matériel quand elle arrive : un de mes halls est resté deux jours sans nettoyage. J'ai aussi besoin qu'on puisse s'arranger entre nous."],
+["D", "Est-ce qu'on peut se mettre d'accord sur une règle simple : chaque sortie notée sur le cahier, et une commande dès qu'il reste un carton ? Dis-moi ce qui serait pratique de ton côté."]
+],
+"34": [
+["M", "Rachid, tu as dix minutes ? Je voudrais qu'on parle des dossiers de la dernière commission."],
+["O", "Quatre dossiers sur quinze ont été ajournés : avis d'imposition manquant, composition familiale non à jour. Les dossiers nous sont arrivés la veille au soir."],
+["S", "Je suis frustré, et inquiet pour la suite."],
+["B", "Mon équipe a besoin de temps pour vérifier les dossiers avant la commission. Quatre logements restent vacants un mois de plus, et quatre familles attendent."],
+["D", "Est-ce qu'on pourrait convenir d'une transmission trois jours avant la commission, avec une liste de contrôle commune ? Je peux en proposer une première version, et tu me dis ce qui est tenable pour ton pôle."]
+],
+"35": [
+["M", "Philippe, est-ce que je peux te voir dix minutes, en tête à tête ?"],
+["O", "Lors des deux derniers comités, tu as dit devant tout le monde que les gardiens remontaient n'importe quoi et que tes techniciens perdaient leur temps. Nous n'en avions pas parlé avant."],
+["S", "J'ai été blessé, et je suis inquiet : deux gardiens ont entendu la phrase et disent qu'ils ne signaleront plus rien."],
+["B", "J'ai besoin que nos désaccords se traitent d'abord entre nous. J'ai aussi besoin que les gardiens continuent à signaler, y compris pour tes équipes."],
+["D", "Je te propose deux choses : que tu viennes me voir directement la prochaine fois, et qu'on regarde ensemble dix signalements récents pour définir ce qu'est un bon signalement. Tu es d'accord ?"]
+],
+"36": [
+["M", "Est-ce que tu as deux minutes ? Je voudrais revenir sur l'agression de la semaine dernière."],
+["O", "Tu es venu sur place dans l'heure. Tu as reçu le gardien avec moi, tu l'as accompagné pour le dépôt de plainte et tu as organisé un rappel par la psychologue du travail. Le lendemain, tu m'as appelé pour savoir comment allait l'équipe."],
+["S", "Je me suis senti soutenu, et lui aussi me l'a dit."],
+["B", "Dans un moment comme celui-là, nous avions besoin de sentir que l'organisme était derrière nous. C'est ce qui a permis au gardien de reprendre son poste."],
+["D", "Je tenais à te le dire. Si cela arrive à un autre secteur, j'aimerais que cette façon de faire devienne notre pratique. Est-ce qu'on pourrait la formaliser ?"]
+],
+"37": [
+["M", "Tu as deux minutes ? Je voudrais te faire un retour sur ton arbitrage."],
+["O", "Quand je t'ai dit que le pôle avait cinq projets en même temps, tu m'as envoyé en deux jours un mail d'une demi-page : trois priorités, deux reports, avec les dates. Tu as présenté toi-même ce choix à la direction."],
+["S", "J'ai été soulagé, et je suis reparti en confiance."],
+["B", "Mon équipe avait besoin d'un cap clair et d'être couverte auprès de la direction. Grâce à cela, nous avons tenu les trois échéances."],
+["D", "Je voulais que tu saches que cela nous a aidés. Est-ce qu'on pourrait garder ce format d'arbitrage écrit chaque fois que les projets s'accumulent ?"]
+],
+"38": [
+["M", "Est-ce que je peux te parler cinq minutes de l'organisation avec mes gardiens ?"],
+["O", "Trois fois ce mois-ci, lors de tes passages, tu as donné directement aux gardiens des consignes qui changeaient mon planning : les encombrants, le nettoyage d'une cave. Un gardien m'a dit qu'il ne savait plus qui écouter."],
+["S", "Je suis mal à l'aise, et inquiet pour ma place auprès de l'équipe."],
+["B", "J'ai besoin que les gardiens reçoivent une seule consigne, et de rester leur interlocuteur pour le planning. Je comprends aussi que tu voies des choses à corriger quand tu passes."],
+["D", "Serais-tu d'accord pour me transmettre tes demandes, par téléphone ou par message, pour que je les intègre le jour même ? En cas d'urgence, tu interviens et tu me préviens ensuite."]
+],
+"39": [
+["M", "Est-ce que tu as dix minutes cette semaine ? Je voudrais te parler des demandes du vendredi."],
+["O", "Sur les six dernières semaines, j'ai reçu quatre demandes urgentes pour le lundi matin, envoyées le vendredi après 17 h. Deux fois, j'ai travaillé le week-end. Une fois, un technicien a annulé un rendez-vous chez un locataire pour finir un tableau."],
+["S", "Je suis fatigué, et préoccupé pour l'équipe."],
+["B", "J'ai besoin de pouvoir anticiper pour répondre correctement, sans prendre sur les week-ends ni sur les rendez-vous des locataires. J'imagine que ces demandes t'arrivent tard à toi aussi."],
+["D", "Est-ce qu'on pourrait lister ensemble les demandes qui reviennent chaque mois et les inscrire au calendrier ? Pour les vraies urgences, peux-tu m'appeler dès que tu en as connaissance ?"]
+],
+"40": [
+["M", "Est-ce que je peux te voir un quart d'heure ? C'est au sujet de l'annonce sur les horaires d'accueil."],
+["O", "En réunion du personnel, tu as annoncé les nouveaux horaires d'accueil. Je ne connaissais pas la décision. Trois collaborateurs sont venus me poser des questions auxquelles je ne pouvais pas répondre, et l'un d'eux m'a dit : « Si même toi tu n'es pas au courant… »"],
+["S", "Je me suis senti en porte-à-faux devant mon équipe."],
+["B", "Je ne conteste pas la décision. Pour la porter auprès de mon équipe, j'ai besoin de la connaître avant elle."],
+["D", "À l'avenir, peux-tu m'informer avant toute annonce qui concerne mon service, même la veille ? Et pour celle-ci, peut-on prendre trente minutes pour que j'aie les réponses à leur donner ?"]
+]
+}

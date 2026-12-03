@@ -1,0 +1,22 @@
+{
+  "name": "feedback-quest",
+  "version": "1.0.0",
+  "description": "Jeu d'entraînement au feedback — WORKLAB",
+  "private": true,
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "build": "node scripts/build-cases.js",
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.16.0",
+    "express": "^4.21.2",
+    "mysql2": "^3.11.5",
+    "qrcode": "^1.5.4"
+  }
+}
